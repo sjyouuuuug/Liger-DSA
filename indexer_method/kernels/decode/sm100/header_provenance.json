@@ -1,0 +1,6 @@
+{
+  "original_header": "deep_gemm/impls/sm100_fp8_paged_mqa_logits.cuh",
+  "original_sha256": "172ccbb470232511d39206daa70a4ccaeeb6ac87084c76a1adc75c5e5350a59e",
+  "instrumented_sha256": "17cc656d691d549e62cd3b25ebb47522bd3fbc710c9fd50f317387bba6d218e2",
+  "status": "Source validated in GB200 job 9751494 (results a625758b); clean extraction has no new GPU run"
+}

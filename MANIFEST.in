@@ -1,0 +1,5 @@
+include requirements.txt install.sh RELEASE_MANIFEST.json .gitignore
+recursive-include indexer_method *.py *.json *.cu *.cuh *.cpp *.h *.hpp
+recursive-include scripts *.py
+recursive-include tests *.py
+global-exclude __pycache__ *.py[cod] *.so

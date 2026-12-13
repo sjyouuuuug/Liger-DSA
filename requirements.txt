@@ -1,0 +1,14 @@
+# Recorded SGLang / CUDA 13 runtime. Install torch from the cu130 wheel index first.
+sglang==0.5.13.post1
+torch==2.11.0
+triton==3.6.0
+sglang-kernel==0.4.3
+sgl-deep-gemm==0.1.2
+flashinfer-python[cu13]==0.6.12
+flashinfer-cubin==0.6.12
+nvidia-cutlass-dsl[cu13]==4.5.2
+apache-tvm-ffi==0.1.9
+ninja==1.13.2
+packaging==26.3
+setuptools==81.0.0
+wheel

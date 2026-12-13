@@ -1,0 +1,6 @@
+{
+  "header": "deep_gemm/impls/sm90_fp8_mqa_logits.cuh",
+  "sha256": "5b68ec52378ec476ccae29515f593a9cdf6a68dea3d64963e09301399dc2e42c",
+  "source": "Installed native header, imported without modifications",
+  "scope": "Private launch configurations only; no installed library replacement"
+}

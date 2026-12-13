@@ -1,0 +1,6 @@
+{
+  "original_sha256": "8a980e9b478c4aace34005d69deedb20586ff5148e12beca2e53b5e9c0c03bab",
+  "instrumented_sha256": "80cddcf56c7b19a119b30e2a4ab38593c28ac6438e3ea4c9b178375efc5943e7",
+  "status": "H200 source preserved byte-for-byte from gb200-rb3-port/95c56b0b; clean extraction has no new GPU run",
+  "original_header": "deep_gemm/impls/sm90_fp8_paged_mqa_logits.cuh"
+}

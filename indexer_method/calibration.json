@@ -1,0 +1,56 @@
+{
+  "0": {
+    "method": "original_RB2/merged_q4",
+    "grid": 8,
+    "candidate_count": 8192,
+    "effective_bits": 3,
+    "physical_key_bytes": 48,
+    "encoder_arithmetic": "FP32"
+  },
+  "12": {
+    "method": "white_a0.5_RB2/merged_q4",
+    "family": "layer_12.json",
+    "family_sha256": "f2ff46e5763ceb92386c73dbd2725fb8dfd2bca542fb63f04c73614f30b34524",
+    "grid": 8,
+    "candidate_count": 8192,
+    "effective_bits": 3,
+    "physical_key_bytes": 48,
+    "encoder_arithmetic": "FP32"
+  },
+  "24": {
+    "method": "white_a0.25_RB2/merged_q4",
+    "family": "layer_24.json",
+    "family_sha256": "4fc1b8c1b8a6d1f498ac39e5991d13c089537582160427e017b0dcffec328650",
+    "grid": 8,
+    "candidate_count": 8192,
+    "effective_bits": 3,
+    "physical_key_bytes": 48,
+    "encoder_arithmetic": "FP32"
+  },
+  "36": {
+    "method": "white_a0.25_RB2/merged_q4",
+    "family": "layer_36.json",
+    "family_sha256": "b3093450f382027bf664dcb8c412fdcc3b6d43bb5163dda0fe36212308d49f4f",
+    "grid": 8,
+    "candidate_count": 8192,
+    "effective_bits": 3,
+    "physical_key_bytes": 48,
+    "encoder_arithmetic": "FP32"
+  },
+  "48": {
+    "method": "original_RB2/merged_q4",
+    "grid": 8,
+    "candidate_count": 8192,
+    "effective_bits": 3,
+    "physical_key_bytes": 48,
+    "encoder_arithmetic": "FP32"
+  },
+  "60": {
+    "method": "original_RB2/merged_q4",
+    "grid": 8,
+    "candidate_count": 8192,
+    "effective_bits": 3,
+    "physical_key_bytes": 48,
+    "encoder_arithmetic": "FP32"
+  }
+}
