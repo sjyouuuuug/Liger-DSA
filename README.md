@@ -57,10 +57,6 @@ These are the CUDA Graph results for the selector alone from [Figures 5 and 6](h
 
 ## Quick start
 
-This release includes CUDA kernels, learned head groups, calibration data and an opt-in SGLang plugin for **DeepSeek-V3.2 on H200 or GB200**. It excludes model weights and the paper's benchmark scripts.
-
-> The plugin serves **one request at a time** with a maximum context of **131,072 tokens**. The GLM-5.2 and 256K results above come from separate research configurations.
-
 ### Install
 
 Use Linux, Python 3.11, a C++ compiler and the CUDA 13.0 development toolkit with `nvcc`. The [installer](install.sh) creates `.venv`, installs PyTorch 2.11.0 and SGLang 0.5.13.post1 with the [pinned dependencies](requirements.txt), and checks the compiler and DeepGEMM headers.
